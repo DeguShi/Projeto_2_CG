@@ -11,6 +11,14 @@ Claro, dadas as limitações do projeto e a baixa diversidade de modelos gratuit
 
 Adicionamos também muitos outros objetos. O objetivo não era fazer o mínimo entregavel, mas sim construir um ambiente coerente e que fosse interessante de explorar.
 
+
+## DEMO
+
+
+https://github.com/user-attachments/assets/f83ce9dd-c1e8-41dd-8cf0-2c775e32d436
+
+
+
 ## Como executar
 
 ```bash
